@@ -1,13 +1,12 @@
 # Backend (FastAPI)
 
-## Quick Start
+## Quick Start (uv)
 
 ```bash
 cd backend
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-uvicorn app.main:app --reload
+cp .env.example .env
+uv sync
+uv run uvicorn app.main:app --reload
 ```
 
 ## Project Structure
@@ -23,7 +22,7 @@ backend/
 │   │   └── config.py
 │   └── main.py
 ├── .env.example
-└── requirements.txt
+└── pyproject.toml
 ```
 
 ## Endpoints
